@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SmileCare Dental Clinic - Doctor Schedules</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      color: #333;
+    }
+
+    /* Header with centered site title and right-side back button */
+    header {
+      background: #2d6cdf;
+      color: white;
+      padding: 1rem 2rem;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center; /* centers the title */
+    }
+
+    .header-title {
+      text-align: center;
+    }
+    .header-title h1 {
+      margin: 0;
+      font-size: 1.4rem;
+      letter-spacing: 0.3px;
+    }
+    .header-title p {
+      margin: 4px 0 0;
+      font-size: 0.95rem;
+      opacity: 0.95;
+    }
+
+    .back-btn {
+      position: absolute;
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: white;
+      color: #2d6cdf;
+      padding: 0.5rem 0.9rem;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 0;
+      cursor: pointer;
+    }
+    .back-btn:hover { background: #cddffc; }
+
+    h2.page-subtitle {
+      text-align: center;
+      margin: 1.75rem 0 1rem;
+      color: #2d6cdf;
+      font-size: 1.1rem;
+    }
+
+    .schedule-table {
+      max-width: 1000px;
+      margin: 0 auto 3rem;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 800px;
+    }
+
+    th, td {
+      padding: 1rem;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background: #2d6cdf;
+      color: white;
+      font-size: 1rem;
+    }
+
+    tr:hover {
+      background: #f0f7ff;
+    }
+
+    .available {
+      color: #1a8b33;
+      font-weight: bold;
+    }
+
+    .full {
+      color: #b31d1d;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.25rem 0;
+      background: #2d6cdf;
+      color: #fff;
+      margin-top: 2rem;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 640px) {
+      .back-btn { right: 12px; padding: 0.4rem 0.7rem; font-size: 0.9rem; }
+      th, td { padding: 0.7rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-title">
+      <h1>SmileCare Dental Clinic</h1>
+      <p>Doctor Schedules & Availability</p>
+    </div>
+    <a class="back-btn" href="homepage.html">Back to Homepage</a>
+  </header>
+
+  <h2 class="page-subtitle">Weekly Schedule</h2>
+
+  <div class="schedule-table" role="region" aria-label="Doctor schedules">
+    <table>
+      <thead>
+        <tr>
+          <th>Doctor</th>
+          <th>Monday</th>
+          <th>Tuesday</th>
+          <th>Wednesday</th>
+          <th>Thursday</th>
+          <th>Friday</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Dr. Anna Cruz</td>
+          <td class="available">9:00 - 12:00</td>
+          <td class="available">9:00 - 12:00</td>
+          <td class="full">Full</td>
+          <td class="available">13:00 - 16:00</td>
+          <td class="available">9:00 - 12:00</td>
+        </tr>
+        <tr>
+          <td>Dr. Miguel Santos</td>
+          <td class="full">Full</td>
+          <td class="available">13:00 - 16:00</td>
+          <td class="available">9:00 - 12:00</td>
+          <td class="available">13:00 - 16:00</td>
+          <td class="available">13:00 - 16:00</td>
+        </tr>
+        <tr>
+          <td>Dr. Carla Ramirez</td>
+          <td class="available">9:00 - 12:00</td>
+          <td class="available">9:00 - 12:00</td>
+          <td class="available">9:00 - 12:00</td>
+          <td class="full">Full</td>
+          <td class="available">13:00 - 16:00</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <footer>
+    © 2025 SmileCare Dental Clinic
+  </footer>
+
+</body>
+</html>

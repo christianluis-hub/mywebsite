@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SmileCare — Login</title>
+  <style>
+    :root {
+      --primary:#457b9d;
+      --accent:#e76f51;
+      --muted:#7b8a90;
+      --card-bg:#ffffff;
+      --page-bg1:#a8dadc;
+      --page-bg2:#f1faee;
+      --radius:10px;
+      --shadow:0 6px 18px rgba(21,32,43,0.12);
+    }
+    html,body {
+      height:100%;margin:0;
+      font-family:Inter,system-ui,Arial,sans-serif;
+    }
+    body {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(to bottom,var(--page-bg1),var(--page-bg2));
+      color:#1d3557;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    .login-card {
+      background:var(--card-bg);
+      padding:32px 28px;
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      width:100%;
+      max-width:380px;
+      text-align:center;
+    }
+    .login-card h1 {
+      margin:0 0 8px;
+      font-size:24px;
+      color:var(--primary);
+    }
+    .login-card p {
+      margin:0 0 24px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    label {
+      display:block;
+      text-align:left;
+      margin-top:14px;
+      margin-bottom:4px;
+      font-weight:600;
+      font-size:14px;
+      color:#1d3557;
+    }
+    input[type="text"],
+    input[type="password"] {
+      width:100%;
+      padding:12px 14px;
+      border-radius:8px;
+      border:1px solid #d9e2e5;
+      font-size:14px;
+      box-sizing:border-box;
+      background:#fff;
+      color:#163042;
+    }
+    .submit-btn {
+      margin-top:24px;
+      width:100%;
+      padding:14px 16px;
+      border-radius:10px;
+      background:var(--primary);
+      color:#fff;
+      border:0;
+      font-weight:700;
+      font-size:16px;
+      cursor:pointer;
+    }
+    .submit-btn:hover {
+      opacity:.95;
+      transform:translateY(-1px);
+    }
+
+    .footer {
+      margin-top:24px;
+      font-size:13px;
+      color:var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <form class="login-card" onsubmit="return handleLogin(event)">
+    <h1>SmileCare</h1>
+    <p>Log in to access the system</p>
+
+    <label for="username">Username</label>
+    <input id="username" name="username" type="text" required placeholder="Enter your username">
+
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" required placeholder="Enter your password">
+
+    <button type="submit" class="submit-btn">Login</button>
+
+    <div class="footer">© 2025 SmileCare Clinic</div>
+  </form>
+
+  <script>
+    function handleLogin(e){
+      e.preventDefault();
+      const user = document.getElementById('username').value;
+      const pass = document.getElementById('password').value;
+
+      // Simple demo authentication
+      if(user === 'admin' && pass === '1234'){
+        alert('Login successful!');
+        window.location.href = 'homepage.html'; // redirect to your main page
+      }else{
+        alert('Invalid username or password.');
+      }
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SmileCare - Dental Track Record</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #a8dadc, #f1faee);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #457b9d;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    .top-button {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background: #e63946;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .top-button:hover {
+      background: #d62828;
+    }
+
+    main {
+      padding: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1d3557;
+      margin-bottom: 30px;
+    }
+
+    form {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    fieldset {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+
+    legend {
+      font-weight: bold;
+      color: #34495e;
+    }
+
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      background: #1d3557;
+      color: white;
+      padding: 12px;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #457b9d;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>SmileCare - Dental Track Record</h2>
+    <a href="homepage.html" class="top-button">Go to Homepage</a>
+  </header>
+
+  <main>
+    <h1>Track Record Form</h1>
+    <form>
+      <!-- Patient Information -->
+      <fieldset>
+        <legend>Patient Information</legend>
+        <label>Full Name:</label>
+        <input type="text" required>
+        <label>Age:</label>
+        <input type="number" min="0" required>
+        <label>Sex:</label>
+        <select>
+          <option>Male</option>
+          <option>Female</option>
+        </select>
+        <label>Address:</label>
+        <textarea rows="2"></textarea>
+        <label>Contact Number:</label>
+        <input type="text">
+        <label>Emergency Contact:</label>
+        <input type="text">
+      </fieldset>
+
+      <!-- Dental History -->
+      <fieldset>
+        <legend>Dental History</legend>
+        <label>Previous dental visits:</label>
+        <textarea rows="2"></textarea>
+        <label>Oral hygiene habits:</label>
+        <textarea rows="2"></textarea>
+      </fieldset>
+
+      <!-- Medical History -->
+      <fieldset>
+        <legend>Medical History</legend>
+        <label>Allergies:</label>
+        <textarea rows="2"></textarea>
+        <label>Current Medications:</label>
+        <textarea rows="2"></textarea>
+        <label>Chronic Diseases:</label>
+        <textarea rows="2"></textarea>
+      </fieldset>
+
+      <!-- Dental Examination -->
+      <fieldset>
+        <legend>Dental Examination</legend>
+        <label>Findings (teeth/gums):</label>
+        <textarea rows="3"></textarea>
+        <label>Diagnosis:</label>
+        <textarea rows="3"></textarea>
+      </fieldset>
+
+      <!-- Treatment Plan -->
+      <fieldset>
+        <legend>Treatment Plan</legend>
+        <label>Recommended Procedures:</label>
+        <textarea rows="3"></textarea>
+        <label>Prescriptions:</label>
+        <textarea rows="3"></textarea>
+        <label>Follow-up Schedule:</label>
+        <input type="date">
+      </fieldset>
+
+      <!-- Dentist Notes -->
+      <fieldset>
+        <legend>Dentist's Notes</legend>
+        <label>Dentist Name:</label>
+        <input type="text">
+        <label>License Number:</label>
+        <input type="text">
+        <label>Additional Notes:</label>
+        <textarea rows="3"></textarea>
+      </fieldset>
+
+      <button type="submit">Submit Record</button>
+    </form>
+  </main>
+
+</body>
+</html>

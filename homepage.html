@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmileCare Dental Clinic</title>
+  
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      line-height: 1.6;
+      background: url("360_F_360694586_cZwzYwIJL7tRdsdEJBvF3BdMIrYDUBLw.jpg") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    /* Remove heavy overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0); /* removed darkness */
+      z-index: -1;
+    }
+
+    /* NAVIGATION BAR */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(52, 152, 219, 0.85);
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-radius: 0 0 15px 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    nav .logo {
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      display: block;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      font-weight: 600;
+    }
+
+    nav ul li a:hover {
+      background: #fff;
+      color: #3498db;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transform: translateY(-2px);
+    }
+
+    /* HEADER SECTION */
+    header {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      color: #222; /* normal text color */
+      padding: 40px 20px;
+      gap: 30px;
+    }
+
+    header h1 {
+      font-size: 50px;
+      margin-bottom: 10px;
+      letter-spacing: 1px;
+      color: #3498db; /* brighter and softer color */
+      text-shadow: none;
+    }
+
+    header p {
+      font-size: 22px;
+      font-weight: 500;
+      color: #555; /* soft gray for readability */
+      text-shadow: none;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #3498db;
+      color: white;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 17px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+
+    .btn:hover {
+      background: #217dbb;
+      color: white;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+
+    /* SHORTCUT BOXES */
+    .shortcuts {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .shortcut-box {
+      width: 200px;
+      height: 130px;
+      background: rgba(255,255,255,0.9); /* lighter background */
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: #3498db;
+      font-size: 18px;
+      font-weight: 700;
+      transition: all 0.3s ease;
+      text-align: center;
+      padding: 10px;
+    }
+
+    .shortcut-box:hover {
+      transform: translateY(-5px) scale(1.03);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      background: #3498db;
+      color: white;
+    }
+
+    /* ABOUT SECTION */
+    .about {
+      padding: 25px 20px;
+      max-width: 850px;
+      background: rgba(255,255,255,0.95);
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+      color: #333;
+      text-align: center;
+      margin-top: 20px;
+    }
+
+    .about h2 {
+      color: #3498db;
+      margin-bottom: 10px;
+      font-size: 28px;
+      font-weight: 700;
+    }
+
+    .about p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(52,152,219,0.85);
+      color: white;
+      font-weight: 500;
+      font-size: 16px;
+      letter-spacing: 0.5px;
+      margin-top: 40px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION MENU -->
+  <nav>
+    <div class="logo">SmileCare</div>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="profile.html">User Profile</a></li>
+      <li><a href="schedules.html">Schedules</a></li>
+      <li><a href="contacts.html">Contact</a></li>
+      <li><a href="index.html">Switch Account</a></li>
+    </ul>
+  </nav>
+
+  <!-- HEADER + SHORTCUTS + ABOUT -->
+  <header>
+    <h1>SmileCare Dental Clinic</h1>
+    <p>Your dental health is our priority</p>
+    <a href="trackrecord.html" class="btn">Go to Dental Track Record</a>
+
+    <!-- SHORTCUT BOXES -->
+    <section class="shortcuts">
+      <a href="Doctorspage.html" class="shortcut-box">Our Doctors</a>
+      <a href="places.html" class="shortcut-box">Our Locations</a>
+      <a href="appointment.html" class="shortcut-box">Book an Appointment</a>
+    </section>
+
+    <!-- ABOUT SECTION BELOW SHORTCUTS -->
+    <section class="about">
+      <h2>About Our Clinic</h2>
+      <p>SmileCare Dental Clinic is a modern dental facility dedicated to providing high-quality oral care for patients of all ages. We offer a wide range of services, including preventive care, dental check-ups, teeth cleaning, cosmetic dentistry, and restorative treatments. Our friendly team of experienced dentists and staff ensure a comfortable and stress-free experience for every patient, helping you achieve a healthy and confident smile.</p>
+    </section>
+  </header>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 SmileCare Dental Clinic. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

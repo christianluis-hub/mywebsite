@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmileCare Dental Clinic - Book Appointment</title>
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+    }
+
+    header {
+      background-color: #2d6cdf;
+      color: white;
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+    }
+
+    header a {
+      background: white;
+      color: #2d6cdf;
+      padding: 0.6rem 1rem;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    header a:hover {
+      background: #cddffc;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 2rem 0;
+      color: #2d6cdf;
+    }
+
+    .appointment-form {
+      max-width: 600px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      padding: 2rem;
+      margin: 0 auto 3rem;
+    }
+
+    .appointment-form label {
+      display: block;
+      margin-top: 1rem;
+      font-weight: bold;
+      color: #2d6cdf;
+    }
+
+    .appointment-form input,
+    .appointment-form select,
+    .appointment-form textarea {
+      width: 100%;
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-top: 0.5rem;
+      font-size: 1rem;
+    }
+
+    .appointment-form button {
+      display: block;
+      width: 100%;
+      background: #2d6cdf;
+      color: white;
+      border: none;
+      padding: 1rem;
+      margin-top: 2rem;
+      border-radius: 5px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .appointment-form button:hover {
+      background: #1a4fa5;
+    }
+
+    .success-message {
+      text-align: center;
+      color: green;
+      margin-top: 1rem;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="homepage.html">Back to Homepage</a>
+  </header>
+
+  <h1>Book an Appointment</h1>
+
+  <form class="appointment-form" onsubmit="showSuccess(event)">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" placeholder="Enter your full name" required>
+
+    <label for="contact">Contact Number</label>
+    <input type="tel" id="contact" placeholder="09XX-XXX-XXXX" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" placeholder="example@email.com" required>
+
+    <label for="branch">Preferred Branch</label>
+    <select id="branch" required>
+      <option value="">-- Select Branch --</option>
+      <option>Downtown</option>
+      <option>Greenfield</option>
+      <option>Lakeside</option>
+      <option>Westview</option>
+      <option>Eastpoint</option>
+    </select>
+
+    <label for="date">Preferred Date</label>
+    <input type="date" id="date" required>
+
+    <label for="time">Preferred Time</label>
+    <input type="time" id="time" required>
+
+    <label for="notes">Additional Notes</label>
+    <textarea id="notes" rows="3" placeholder="Optional..."></textarea>
+
+    <button type="submit">Submit Appointment</button>
+    <p class="success-message" id="successMsg">✅ Your appointment has been submitted successfully!</p>
+  </form>
+
+  <script>
+    function showSuccess(event) {
+      event.preventDefault();
+      document.getElementById('successMsg').style.display = 'block';
+      event.target.reset();
+    }
+  </script>
+
+</body>
+</html>
